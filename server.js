@@ -13,8 +13,8 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname)));
 
 // DeepSeek R1 API配置
-const API_KEY = 'f6473cac-7d5b-4b5a-83fd-aedbc453eec4';
-const API_URL = 'https://ark.cn-beijing.volces.com/api/v3/chat/completions';
+const API_KEY = process.env.DEEPSEEK_API_KEY;
+const API_URL = process.env.API_URL;
 
 // 系统提示词
 const SYSTEM_PROMPT = `你是一位专业的生活教练，拥有丰富的心理学和个人发展知识。你的目标是：
